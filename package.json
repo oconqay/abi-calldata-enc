@@ -1,0 +1,11 @@
+{
+  "name": "abi-calldata-enc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "Ethan Walker",
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/",
+    "check": "node --experimental-strip-types --check src/abi.ts"
+  }
+}
